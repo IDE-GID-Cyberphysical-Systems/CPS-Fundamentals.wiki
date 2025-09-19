@@ -1,4 +1,4 @@
-Cyber-Physical Systems is a module for both IDE and Visiting GID students that occurs over 6 weeks of teaching in the autumn term. As students joining both programmes come from a wide variety of backgrounds - some with no coding or electronics experience and some with extensive experience - these set of lessons are to help introduce some of the key tools and concepts that will be needed. Students who feel they need to spend more time to better grasp these topics will then have time to indepedently work on their skills before the module begins in October.
+Cyber-Physical Systems is a module for IDE that occurs over 6 weeks of teaching in the autumn term. As students joining both programmes come from a wide variety of backgrounds - some with no coding or electronics experience and some with extensive experience - these set of lessons are to help introduce some of the key tools and concepts that will be needed. Students who feel they need to spend more time to better grasp these topics will then have time to indepedently work on their skills before the module begins in October.
 
 These lesssons aim to help you to: 
 * set up your laptop so that you can program an Arduino board;
@@ -14,7 +14,7 @@ It is possible to use a Chromebook, but you will need to use the [Arduino Web Ed
 **USB Port -** Your laptop needs to have a USB port. You will connect your Arduino board to your laptop using a USB lead. A USB micro to USB-A lead will be provided in your kit. If your laptop does not have a USB-A port, you need to get an adaptor for your laptop.
 
 
-## Kit Provided by IDE/GID
+## Kit Provided by IDE
 * [Arduino Nano Every board](https://docs.arduino.cc/hardware/nano-every)
 * USB micro lead
 * Breadboard
@@ -22,10 +22,9 @@ It is possible to use a Chromebook, but you will need to use the [Arduino Web Ed
 * Trim pot (potentiometer)
 * Tactile button (switch)
 * LEDs
-* 220 Ohm resistors
+* 3 x 220 Ohm resistors
 * Servo motor and capacitor
 * [Kitronik LED Zip Stick](https://kitronik.co.uk/products/35129-zip-strip) and 330 Ohm resistor
-* 3 x AA batteries and battery pack
 
 
 
