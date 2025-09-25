@@ -15,7 +15,7 @@ The pin diagram is provided again here for your convenience.
 
 3. Add a second LED on pin 3. Change and add code to the sketch so that only one LED is turned on when the potentiometer is above the threshold and then only the other LED is turned on when below the threshold.
 
-4. Add a third LED on pin 4. Change the code once more, this time setting a second threshold at a different value. Have only one LED turn on at a time depending on if the potentiometer is (1) below both thresholds, (2) between the two thresholds, or (3) above both thresholds. You might find [the documentation on using `&&`](https://www.arduino.cc/reference/en/language/structure/boolean-operators/logicaland/) useful.
+4. Add a third LED on pin 4. Change the code once more, this time setting a second threshold at a different value. Have only one LED turn on at a time depending on if the potentiometer is (1) below both thresholds, (2) between the two thresholds, or (3) above both thresholds. You might find [the documentation on using `&&`](https://docs.arduino.cc/language-reference/en/structure/boolean-operators/logicalAnd/) useful.
 
 5. Moving away from `if` statements and onto `for` loops, go through the steps in the [Arduino looping tutorial](https://docs.arduino.cc/built-in-examples/control-structures/ForLoopIteration). You will need to make a few changes though as you have only 3 LEDs. You can remove the potentiometer from your circuit, but keep the LEDS on pins 2, 3, and 4. You then need to change the values in the `for` loops to reflect that you are using 3 LEDS, not 6. 
 
