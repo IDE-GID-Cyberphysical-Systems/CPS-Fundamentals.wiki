@@ -2,7 +2,8 @@ Now that you are familiar with the basics of working with the Arduino platform, 
 
 ## Online short courses and tutorials
 
-[LinkedIn Learning](https://www.linkedin.com/learning) - as an Imperial student you have access to all the content on LinkedIn Learning, and there is a long list of Arduino courses. You need to have a LinkedIn account and have it associated with your Imperial email address.
+[LinkedIn Learning](https://www.linkedin.com/learning) - as an Imperial student you have access to all the content on LinkedIn Learning, and there is a long list of Arduino courses. You need to have a LinkedIn account and have it associated with your Imperial email address. [Electronics Foundations](https://www.linkedin.com/learning/electronics-foundations-fundamentals/solution-limit-current-to-an-led?u=2720425) and 
+[Principles of Basic Electronic Circuits](https://www.linkedin.com/learning/electronics-foundations-basic-circuits/principles-of-basic-electronic-circuits?u=2720425) are two recommended courses.
 
 [Adafruit Learning System](https://learn.adafruit.com/guides/beginner) - Adafruit is a New York City-based company that makes open source hardware and many excellent learning resources to support it. They have a variety of tutorials on many topics that may be useful for your project.
 
